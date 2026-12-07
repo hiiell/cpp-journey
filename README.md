@@ -1,0 +1,1 @@
+jangan menggunakan USING NAMESPACE STD
