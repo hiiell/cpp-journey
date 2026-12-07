@@ -1,0 +1,46 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+
+# Build directories
+build/
+bin/
+dist/
+
+# IDE - Visual Studio Code
+.vscode/
+
+# IDE - Visual Studio
+.vs/
+*.sln
+*.vcxproj*
+*.user
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
